@@ -10,4 +10,5 @@ return to space and go to duro, he maybe should attack some huts to take it. If 
 could be in the sun he must take after sun… and finally if he takes the way right and goes duro he has to
 kill the stormtroopers that took the girl
 
-!https://github.com/SrPerso/ZORK-TheLastHope/blob/master/first%20map%20idea.PNG
+Map V_0.1
+(!)[First idea](https://github.com/SrPerso/ZORK-TheLastHope/blob/master/first%20map%20idea.PNG)
