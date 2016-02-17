@@ -1,8 +1,0 @@
-##A long time ago in a galaxy far, far away....
-
- The New Empire took over the Galaxy causing a horrible place to live in peace. On a distant planet from the centre of the Galaxy was a kid called Perka whose family was murdered by de New Empire. He found a mysterious star ship half buried witch he was start a new adventure.
-
-
-[What is the game about](First Ideas)
-
-
