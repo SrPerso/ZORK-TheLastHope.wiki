@@ -9,3 +9,6 @@
 
 *[First Ideas](First Ideas)
 
+*[Items & NPCs](Items & NPCs)
+
+*[Win conditions](Win Conditions)
