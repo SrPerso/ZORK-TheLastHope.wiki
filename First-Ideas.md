@@ -11,4 +11,4 @@ could be in the sun he must take after sun… and finally if he takes the way ri
 kill the stormtroopers that took the girl
 
 Map V_0.1
-![First idea](https://github.com/SrPerso/ZORK-TheLastHope/blob/master/first%20map%20idea.PNG)
+![First idea](https://github.com/SrPerso/ZORK-TheLastHope/blob/master/Wiki%20things/map0.png)
