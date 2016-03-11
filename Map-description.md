@@ -6,8 +6,8 @@
 #Map V_0.2
 ###Map 
 
-![Map](https://github.com/SrPerso/ZORK-TheLastHope/blob/master/Wiki%20things/map1.png)
+![Map](https://github.com/SrPerso/ZORK-TheLastHope/blob/master/Wiki%20things/map1.jpg)
 ###map with conexions
-![Map](https://github.com/SrPerso/ZORK-TheLastHope/blob/master/Wiki%20things/map2.png)
+![Map](https://github.com/SrPerso/ZORK-TheLastHope/blob/master/Wiki%20things/map2.jpg)
 ###final map
-![Map](https://github.com/SrPerso/ZORK-TheLastHope/blob/master/Wiki%20things/map3.png)
+![Map](https://github.com/SrPerso/ZORK-TheLastHope/blob/master/Wiki%20things/map3.jpg)
