@@ -11,3 +11,5 @@
 ![Map](https://github.com/SrPerso/ZORK-TheLastHope/blob/master/Wiki%20things/map2.jpg)
 ###final map
 ![Map](https://github.com/SrPerso/ZORK-TheLastHope/blob/master/Wiki%20things/map3.jpg)
+###exits/rooms map
+![Map](https://github.com/SrPerso/ZORK-TheLastHope/blob/master/Wiki%20things/map4.jpg)
