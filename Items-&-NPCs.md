@@ -1,4 +1,4 @@
-##Items
+## Items
 
 * **Stone:** founded in the first planet, you can broke a window with it.
 * **Stick:** you can use it for kick someone or something.
@@ -9,7 +9,7 @@
 * **Oil:** combustible for the ship
 * **Cable:** maybe could repair a starship
 
-##NPCs
+## NPCs
 
 * **Perka:** the main character.
 * **Girl:** rebel princess
